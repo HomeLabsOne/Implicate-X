@@ -4,11 +4,11 @@
 
 Explore applications that bring software and electronics together, or find a TinyCLR driver for your next project.
 
-**[Projects](#-projects)** · **[TinyCLR drivers](#-tinyclr-drivers)** · **[All repositories](https://github.com/Implicate-X?tab=repositories)**
+**[Applications](#-applications)** · **[TinyCLR drivers](#-tinyclr-drivers)** · **[All repositories](https://github.com/Implicate-X?tab=repositories)**
 
 ---
 
-## 🚀 Projects
+## 🚀 Applications
 
 ### 📻 [THERadioReceiver](https://github.com/Implicate-X/THERadioReceiver)
 
