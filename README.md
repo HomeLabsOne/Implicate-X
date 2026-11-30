@@ -30,27 +30,27 @@ Drivers are organized by category under `ImplicateX.TinyCLR.Drivers`. Choose a c
 ### 🔌 Adapter
 
 - **Network** · [Enc28j60](https://github.com/Implicate-X/ImplicateX.TinyCLR.Drivers.Adapter.Network.Enc28j60)
-
+---
 ### 🔀 Decoder
 
 - **IR** · [BDD](https://github.com/Implicate-X/ImplicateX.TinyCLR.Drivers.Decoder.IR.BDD)
 - [Ls7366](https://github.com/Implicate-X/ImplicateX.TinyCLR.Drivers.Decoder.Ls7366)
 - [Vs1053](https://github.com/Implicate-X/ImplicateX.TinyCLR.Drivers.Decoder.Vs1053)
-
+---
 ### 🖥️ Display
 
 - [Generic16x2VFD](https://github.com/Implicate-X/ImplicateX.TinyCLR.Drivers.Display.Generic16x2VFD)
 - [Ssd1322](https://github.com/Implicate-X/ImplicateX.TinyCLR.Drivers.Display.Ssd1322)
-
+---
 ### 📦 Expander
 
 - [Mcp23017](https://github.com/Implicate-X/ImplicateX.TinyCLR.Drivers.Expander.Mcp23017)
-
+---
 ### 💾 Memory
 
 - [At24c256](https://github.com/Implicate-X/ImplicateX.TinyCLR.Drivers.Memory.At24c256)
 - [Mb85Rc256v](https://github.com/Implicate-X/ImplicateX.TinyCLR.Drivers.Memory.Mb85Rc256v)
-
+---
 ### 📻 Tuner
 
 - [Tef668x](https://github.com/Implicate-X/ImplicateX.TinyCLR.Drivers.Tuner.Tef668x)
