@@ -25,13 +25,13 @@ A cross-platform .NET demonstration system connecting modern software to a real 
 
 Drivers are organized by category under `ImplicateX.TinyCLR.Drivers`. Choose a category to find a repository:
 
-**🔌[Adapter](#adapter)** · **🔀[Decoder](#decoder)** · **🖥️[Display](#display)** · **📦[Expander](#expander)** · **💾[Memory](#memory)** · **📻[Tuner](#tuner)**
+**🔌 [Adapter](#adapter)** · **🔀 [Decoder](#decoder)** · **🖥️ [Display](#display)** · **📦 [Expander](#expander)** · **💾 [Memory](#memory)** · **📻 [Tuner](#tuner)**
 
 ### Adapter
 
 - **Network** · [Enc28j60](https://github.com/Implicate-X/ImplicateX.TinyCLR.Drivers.Adapter.Network.Enc28j60)
 
-### Decoder
+###🔌 Decoder
 
 - **IR** · [BDD](https://github.com/Implicate-X/ImplicateX.TinyCLR.Drivers.Decoder.IR.BDD)
 - [Ls7366](https://github.com/Implicate-X/ImplicateX.TinyCLR.Drivers.Decoder.Ls7366)
