@@ -27,11 +27,11 @@ Drivers are organized by category under `ImplicateX.TinyCLR.Drivers`. Choose a c
 
 **🔌 [Adapter](#adapter)** · **🔀 [Decoder](#decoder)** · **🖥️ [Display](#display)** · **📦 [Expander](#expander)** · **💾 [Memory](#memory)** · **📻 [Tuner](#tuner)**
 
-🔌 ### Adapter
+### 🔌 Adapter
 
 - **Network** · [Enc28j60](https://github.com/Implicate-X/ImplicateX.TinyCLR.Drivers.Adapter.Network.Enc28j60)
 
-🔀 ### Decoder
+### 🔀 Decoder
 
 - **IR** · [BDD](https://github.com/Implicate-X/ImplicateX.TinyCLR.Drivers.Decoder.IR.BDD)
 - [Ls7366](https://github.com/Implicate-X/ImplicateX.TinyCLR.Drivers.Decoder.Ls7366)
