@@ -2,7 +2,7 @@
 
 ### Embedded systems, .NET & hardware
 
-Explore applications that bring software and electronics together, or find a TinyCLR driver for your next project.
+Explore applications that bring software and electronics together, or find a TinyCLR driver for your next project.<br/>
 The former ImplicateX repositories have been migrated to this HomeLabsOne site.
 
 **[Applications](#-applications)** · **[TinyCLR drivers](#-tinyclr-drivers)** · **[All repositories](https://github.com/Implicate-X?tab=repositories)**
