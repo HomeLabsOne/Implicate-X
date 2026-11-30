@@ -25,7 +25,7 @@ A cross-platform .NET demonstration system connecting modern software to a real 
 
 Drivers are organized by category under `ImplicateX.TinyCLR.Drivers`. Choose a category to find a repository:
 
-**[Adapter](#adapter)** · **[Decoder](#decoder)** · **[Display](#display)** · **[Expander](#expander)** · **[Memory](#memory)** · **[Tuner](#tuner)**
+**🔌[Adapter](#adapter)** · **[Decoder](#decoder)** · **[Display](#display)** · **[Expander](#expander)** · **[Memory](#memory)** · **[Tuner](#tuner)**
 
 ### Adapter
 
